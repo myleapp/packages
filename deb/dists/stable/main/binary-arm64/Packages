@@ -1,0 +1,54 @@
+Package: myle
+Architecture: arm64
+Version: 0.1.0-1
+Priority: optional
+Section: utils
+Maintainer: Myle <contact@myleapp.fr>
+Installed-Size: 10311
+Filename: pool/main/m/myle/myle_0.1.0-1_arm64.deb
+Size: 3196766
+MD5sum: 898bf96490f5b22acd795dca035a949a
+SHA1: bf931ef407912ae2a58ba7cc81feeed8ea485148
+SHA256: 9d2333cc594a75ee483e508ee0d4c6f8ad3945126a6389e9907e679f5660c2bb
+SHA512: 9c57ef09f707591d96505a78d79d4420410ba139207f60d3fac4160ffa7b40d682a1da1055a606b7391a5c7379ab01167184a6a2e43ec76edc93938ece62f8f7
+Homepage: https://developers.myleapp.fr/en/guides/cli
+Description: Command-line tool for the Myle API.
+ myle calls the Myle API (https://api.myleapp.fr) from a terminal, the Stripe
+ CLI's way: myle login --interactive, myle products list, myle get /me.
+
+Package: myle
+Architecture: arm64
+Version: 0.1.1-1
+Priority: optional
+Section: utils
+Maintainer: Myle <contact@myleapp.fr>
+Installed-Size: 10311
+Filename: pool/main/m/myle/myle_0.1.1-1_arm64.deb
+Size: 3197554
+MD5sum: 33482616e18bc65a8562a32ef92231f4
+SHA1: 54c296296252d961e8aa29dc6a170a5a6ddc0295
+SHA256: 7fd51271ffa2755cfa18b7128ae071b81183074ac135262ab13a182946641659
+SHA512: 151d18565a750b3506fcb413565a4e4f95b574ba0ebba443f7e8749f55ada29a83b6a14cd6f3f7e9f167915b317c4596da979540c02901cd180f0b77357f3771
+Homepage: https://developers.myleapp.fr/en/guides/cli
+Description: Command-line tool for the Myle API.
+ myle calls the Myle API (https://api.myleapp.fr) from a terminal, the Stripe
+ CLI's way: myle login --interactive, myle products list, myle get /me.
+
+Package: myle
+Architecture: arm64
+Version: 0.2.0-1
+Priority: optional
+Section: utils
+Maintainer: Myle <contact@myleapp.fr>
+Installed-Size: 10877
+Filename: pool/main/m/myle/myle_0.2.0-1_arm64.deb
+Size: 3262112
+MD5sum: 60cb25857a00099471f7284bccab0a18
+SHA1: 8fb75e3078128098b86490be787c5de244e9d026
+SHA256: 8f8d9dc643b3bda5a895ba3a9333853ffc756a926a53c5d3bae7fe91058973c1
+SHA512: 9d1cdbec87e01b6fe6ad272d9364cb95c58376ec49b46b5f6fdd896a94df3408492262cbae6831d9ac977167fb65586efd7dbbc2fa3bd982b8aa6afe0dfeee4f
+Homepage: https://developers.myleapp.fr/en/guides/cli
+Description: Command-line tool for the Myle API.
+ myle calls the Myle API (https://api.myleapp.fr) from a terminal, the Stripe
+ CLI's way: myle login --interactive, myle articles list, myle get /me.
+

@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sun, 29 Nov 2026 21:37:47 +0000
+Description: The Myle CLI (https://developers.myleapp.fr)
+Label: Myle
+Origin: Myle
+Suite: stable
+MD5Sum:
+ 2c380e6e8a9a5b158b972c2dae52a457             2283 main/binary-amd64/Packages
+ 9ea8599c24a72797ba1e8c651df00c3a              930 main/binary-amd64/Packages.gz
+ 680c25657b585b2ffdd3aa172de3a3fb             2283 main/binary-arm64/Packages
+ 29e49cc77f30d82a052f03e745b6d77d              927 main/binary-arm64/Packages.gz
+SHA1:
+ 82f81c7294f28f8270b91411c8fe872f7862aa3d             2283 main/binary-amd64/Packages
+ f0b521c35fc02dababa9174d9734b3271a6524ad              930 main/binary-amd64/Packages.gz
+ 0bec90b8caaa451dab8b3fc75482da03cd3c0489             2283 main/binary-arm64/Packages
+ c18409c31d03faaa621038112516151933593ef3              927 main/binary-arm64/Packages.gz
+SHA256:
+ fef003132e3eae2304b25f3e9790b2c30a401882199c4e7829bd1bfa576d707d             2283 main/binary-amd64/Packages
+ 14c3987aa3401a0ada10d8713006c1fe99702e71bc9c422968980e9bc7a12c20              930 main/binary-amd64/Packages.gz
+ aa0f8dd0ff6b41e5fde7eaa6b2818f1f984edebad8fca5949ddfef0ab5ced81c             2283 main/binary-arm64/Packages
+ 1015b16e3d2186b624fc1ef2e48fe85d995f588e1a42b5fc4a308be5c164a9a2              927 main/binary-arm64/Packages.gz
+SHA512:
+ 97cb379fb4abb437cf89a5e7e6fe9d91617ad013496ce796ae1ebd2f767ddb54b7a1bb352afcaf223930d9e217a77593d2cc165a932e705b1e4f142cb210cc18             2283 main/binary-amd64/Packages
+ 5a72980934d02259d0161a9e65a8a75c820104418253d270bc419c24592835dca4161b243d4bf329803e9b95ce0fb9ea84aa4d6499f307f9011df44126ebc18d              930 main/binary-amd64/Packages.gz
+ 682bacdf1aedaebb4ccf9312cbe5127d017d0a53fee99d897a7904fb1348d8f808b7a168f1bc51ee56c8cefb5deb62ef6b8450acf157a3d3c30d18b20697a4d4             2283 main/binary-arm64/Packages
+ f36c38a3bd969b7be0a2656c0c309da39467771a0d4fda42078bf51fd64568261b6490c9f67d4b726c90401533e4807bd31ce14d91c2c9d426471a40c9569dac              927 main/binary-arm64/Packages.gz
