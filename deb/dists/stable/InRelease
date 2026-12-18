@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 14:27:32 +0000
+Description: The Myle CLI (https://developers.myleapp.fr)
+Label: Myle
+Origin: Myle
+Suite: stable
+MD5Sum:
+ 963bb39126a193c03f4b26b77c7bccb6             3044 main/binary-amd64/Packages
+ 00dec1178f1af26ed9d185a1f77207ee             1117 main/binary-amd64/Packages.gz
+ 5dda1219c8bc244c1c8d9480b7e72bc9             3044 main/binary-arm64/Packages
+ efc8bd5920338ed2b54aaf0434f113ba             1118 main/binary-arm64/Packages.gz
+SHA1:
+ ae60b4b1e2516809149d1d5ed2a48658f1146f62             3044 main/binary-amd64/Packages
+ 938cc8d19608dc0fadb829da4e9b6668542d06c3             1117 main/binary-amd64/Packages.gz
+ c5660973486b77922223aac9bdade2dde97da90e             3044 main/binary-arm64/Packages
+ 6a3e26697aacdf1844ab34b5d7657357887dec5b             1118 main/binary-arm64/Packages.gz
+SHA256:
+ 68352961641d06a581ae8a94853d57ed2b78035e4981457a2cc3bb5bcfb0f1d8             3044 main/binary-amd64/Packages
+ 0a9d0adfa7a3da627a356edb53ee4031baf447ed1abee1de280422840c272a7c             1117 main/binary-amd64/Packages.gz
+ 42e6cd0666db5d848b5cab1aaffe62a5474483f4bd5aeee231f7eabd26e7d6e2             3044 main/binary-arm64/Packages
+ 67bb2ca128a2b54d80cb5b2fcc320e9c5e1d622b9ab6af5dc80501caa823628a             1118 main/binary-arm64/Packages.gz
+SHA512:
+ 5a9d5276e5948ec0761335ffa3b882592f4a7139a00f9029d559c6b50843bec7157aa548f33a3f47e62bcb5383c05bd046cca8bdfe618b22acc7ccf251ac6168             3044 main/binary-amd64/Packages
+ bca22cc89c242a49f5c67bef597b2e7bd9bc948c092bddd4c2871dbd76c50c9a08048385f6ca0de2f3ffa0a045a6a3ca5f0c4a28e70da18e61c1d40087cee6ae             1117 main/binary-amd64/Packages.gz
+ 12bf7e1985d60fa496eb9e2c93ac75f1e37fda4af1b292dc912da679389978a0d4b33ab6206f6bed4c70b61fb41f938d4d0dab7ead3d7cb43ac4d3baa5e5b91b             3044 main/binary-arm64/Packages
+ 9fdf524fa8b472df615ce776def0d9aeb223882b6a16abefeace36b6c68078b69896d17a34c0504728d515f53c721c6d43f5046b19f74fe74a7e62a708cca766             1118 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE3zmKkoNgqN4mq7VA6jkSjHsvoZIFAmslQtQACgkQ6jkSjHsv
+oZJ9oRAAwHf3GVksWesXmYIZ+IHTqEG/jwS4CP+3gEibfgAaAaXxV5V+gxNDoPdw
+BjOAG/H2dE+pcCYn3e2selyNV0+SgHwX2OCJVrXaPBNzLuoTq/CqrexpyAkfbh67
+uUM+Re8ankKPXb3x+9wtOLUSDz6ABfgo+sLfjuea5KacIEqbwBPg9kKuewXOxhIL
+HK0NoEXV5FoqQk7qtzaoTUQPiz5eUZxcrdvfwVwcsDQNFknQRZV/dNJWtDkCulqY
+AmeB9NK8UjRpZe6pNpYQR27awRVZyaw0tN4v6VxGH96qH/43/PQRQWsKiLnWh0w6
+yMFbMzbmtVmFF0urQXkavC0FbpjYQfFZvKiXNFrrvQbB6fNYSamRfOP76y9sdRjv
+KuSYQFUoe3c7jr1/ELvUs8i8b9wCe8nTIDj8JGp7Z60UeVu+/fIaLBss3zfnIsfS
+E35IEPLS6BzAgRX3LyJr25DIZ9l7z9I62KzddXR8lFFfdpaHj8jnD8pOMXr/nfw/
+x5a45fkMQ8lS6nbCtYwRZzf3YMkbhBEnlkEsFzRASXNoHl/ieY2ulg8DgQpK4xiQ
+IVduvBeWlb9wJ3CI3yT3Mle0YsUeH6FaSPYPt8Xw2uxjSyZOQbABOjgXHXIM4G91
+SZgsE4VwWw2I3Hz5pS1nB0JZBjgV+jlglvrzijWXHnFb/e29yg8=
+=hWN5
+-----END PGP SIGNATURE-----
